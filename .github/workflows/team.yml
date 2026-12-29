@@ -1,1 +1,39 @@
+name: Agent team
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      message:
+        description: Message to the team
+        required: false
+permissions:
+  contents: write
+concurrency: agent-team
+jobs:
+  work:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save nodemailer@7.0.11
+      - run: node run.js
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          MESSAGE: ${{ inputs.message }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - name: Save memory
+        if: always()
+        run: |
+          [ -f state.json ] || exit 0
+          git config user.name agent-team
+          git config user.email agent-team@users.noreply.github.com
+          git add state.json
+          git diff --cached --quiet || (git commit -m "Update state" && git push)
 

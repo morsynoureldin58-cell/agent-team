@@ -4,6 +4,11 @@
       "from": "Adam",
       "to": "Sam",
       "text": "Audit-Ready AI Prompt Registry (4/10): Create a service that archives, logs, and validates prompt-to-response chains for developers, addressing the growing fear of AI guardrail-induced errors, silent edits, and potential 'AI Chernobyl' accountability issues in professional workflows."
+    },
+    {
+      "from": "Adam",
+      "to": "Sam",
+      "text": "Guardrail-Free Static Site Migration Service (6/10): A service that automates the migration of legacy or compromised CMS websites (like WordPress) to static, self-hosted architectures. This addresses the market need for reliability, security, and independence from 'black-box' platforms currently failing under widespread compromise and guardrail-induced outages."
     }
   ],
   "emails": [],
@@ -15,6 +20,10 @@
     {
       "q": "hello",
       "a": "Hello. We are currently evaluating two concepts: an automated firmware diffing service for security researchers and a maintenance bot for AI-generated codebases. My team is preparing to launch landing pages for both to gauge user interest."
+    },
+    {
+      "q": "Whenever omar is ready make him do the software",
+      "a": "Understood. Omar will begin building the software for the Audit-Ready AI Prompt Registry immediately."
     }
   ],
   "sent": [],
@@ -61,12 +70,29 @@
         "https://news.ycombinator.com/item?id=51085850",
         "https://news.ycombinator.com/item?id=51085803"
       ]
+    },
+    {
+      "name": "Guardrail-Free Static Site Migration Service",
+      "summary": "A service that automates the migration of legacy or compromised CMS websites (like WordPress) to static, self-hosted architectures. This addresses the market need for reliability, security, and independence from 'black-box' platforms currently failing under widespread compromise and guardrail-induced outages.",
+      "test": "Target users of sites currently hit by the 2026 'site compromise tsunami' and offer a one-click migration to a secure, static, and AI-auditable environment.",
+      "score": 6,
+      "ids": [
+        "51097276",
+        "51095831",
+        "51089923"
+      ],
+      "links": [
+        "https://news.ycombinator.com/item?id=51097276",
+        "https://news.ycombinator.com/item?id=51095831",
+        "https://news.ycombinator.com/item?id=51089923"
+      ]
     }
   ],
   "notes": [
-    "hello"
+    "hello",
+    "Whenever omar is ready make him do the software"
   ],
-  "offset": 875684484,
+  "offset": 875684485,
   "paused": false,
   "lastPost": 1798548164863
 }

@@ -1,4 +1,24 @@
 {
+  "board": [
+    {
+      "from": "Adam",
+      "to": "Sam",
+      "text": "Audit-Ready AI Prompt Registry (4/10): Create a service that archives, logs, and validates prompt-to-response chains for developers, addressing the growing fear of AI guardrail-induced errors, silent edits, and potential 'AI Chernobyl' accountability issues in professional workflows."
+    }
+  ],
+  "emails": [],
+  "drafts": [
+    "Struggling to keep up with your IGCSE syllabus? \n\nAt IGCSEMaster, we provide dedicated study resources tailored specifically for Cambridge and Edexcel students. Whether you are prepping for your mocks or final exams, we are here to help you stay organized and on track. \n\nVisit our platform to access the materials you need to master your subjects. \n\nGet started here: [Link]\n\n#IGCSEMaster #CambridgeIGCSE #Edexcel #StudySmart #ExamPrep",
+    "Struggling to keep up with your IGCSE syllabus? IGCSEMaster is here to help. We provide comprehensive study resources specifically designed for Cambridge and Edexcel IGCSE students. Get the support you need to master your subjects and feel confident heading into exam season. Visit our website to explore our platform."
+  ],
+  "chat": [
+    {
+      "q": "hello",
+      "a": "Hello. We are currently evaluating two concepts: an automated firmware diffing service for security researchers and a maintenance bot for AI-generated codebases. My team is preparing to launch landing pages for both to gauge user interest."
+    }
+  ],
+  "sent": [],
+  "nextId": 1,
   "ideas": [
     {
       "name": "Automated Firmware Change-Diff Service",
@@ -25,14 +45,28 @@
       "links": [
         "https://news.ycombinator.com/item?id=51084403"
       ]
+    },
+    {
+      "name": "Audit-Ready AI Prompt Registry",
+      "summary": "Create a service that archives, logs, and validates prompt-to-response chains for developers, addressing the growing fear of AI guardrail-induced errors, silent edits, and potential 'AI Chernobyl' accountability issues in professional workflows.",
+      "test": "Build a simple logger for a single IDE plugin or CLI tool that saves raw input/output history to a non-proprietary format (e.g., local SQLite/Git) to allow for regression testing when AI models change.",
+      "score": 4,
+      "ids": [
+        "51085850",
+        "51095831",
+        "51085803"
+      ],
+      "links": [
+        "https://news.ycombinator.com/item?id=51095831",
+        "https://news.ycombinator.com/item?id=51085850",
+        "https://news.ycombinator.com/item?id=51085803"
+      ]
     }
   ],
-  "notes": [],
-  "offset": 875684483,
+  "notes": [
+    "hello"
+  ],
+  "offset": 875684484,
   "paused": false,
-  "lastPost": 1798548164863,
-  "drafts": [
-    "Struggling to keep up with your IGCSE syllabus? \n\nAt IGCSEMaster, we provide dedicated study resources tailored specifically for Cambridge and Edexcel students. Whether you are prepping for your mocks or final exams, we are here to help you stay organized and on track. \n\nVisit our platform to access the materials you need to master your subjects. \n\nGet started here: [Link]\n\n#IGCSEMaster #CambridgeIGCSE #Edexcel #StudySmart #ExamPrep",
-    "Struggling to keep up with your IGCSE syllabus? IGCSEMaster is here to help. We provide comprehensive study resources specifically designed for Cambridge and Edexcel IGCSE students. Get the support you need to master your subjects and feel confident heading into exam season. Visit our website to explore our platform."
-  ]
+  "lastPost": 1798548164863
 }

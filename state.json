@@ -1,0 +1,24 @@
+{
+  "ideas": [
+    {
+      "name": "Automated Firmware Change-Diff Service",
+      "summary": "Develop a specialized service that monitors, translates, and diffs proprietary firmware updates to provide clear, human-readable changelogs. This addresses the lack of transparency in opaque device updates, providing value to security researchers and power users.",
+      "test": "Create a landing page describing the value of 'transparent firmware updates' and offer a free sample report on a common consumer IoT device to gauge interest from the enthusiast community.",
+      "score": 6,
+      "ids": [
+        "51099403"
+      ],
+      "question": "",
+      "links": [
+        "https://news.ycombinator.com/item?id=51099403"
+      ]
+    }
+  ],
+  "notes": [],
+  "offset": 875684483,
+  "paused": false,
+  "lastPost": 0,
+  "drafts": [
+    "Struggling to keep up with your IGCSE syllabus? \n\nAt IGCSEMaster, we provide dedicated study resources tailored specifically for Cambridge and Edexcel students. Whether you are prepping for your mocks or final exams, we are here to help you stay organized and on track. \n\nVisit our platform to access the materials you need to master your subjects. \n\nGet started here: [Link]\n\n#IGCSEMaster #CambridgeIGCSE #Edexcel #StudySmart #ExamPrep"
+  ]
+}

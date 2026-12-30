@@ -9,6 +9,11 @@
       "from": "Adam",
       "to": "Sam",
       "text": "Guardrail-Free Static Site Migration Service (6/10): A service that automates the migration of legacy or compromised CMS websites (like WordPress) to static, self-hosted architectures. This addresses the market need for reliability, security, and independence from 'black-box' platforms currently failing under widespread compromise and guardrail-induced outages."
+    },
+    {
+      "from": "Adam",
+      "to": "Sam",
+      "text": "Human-Verified Codebase Audit for AI-Generated Projects (5/10): With a sudden influx of AI-authored PRs and concerns about code quality/sustainability, this service provides manual, human-centric validation for repositories to ensure logic integrity and maintainability, specifically targeting the 'AI-slop' problem in small open-source projects."
     }
   ],
   "emails": [],
@@ -85,6 +90,22 @@
         "https://news.ycombinator.com/item?id=51097276",
         "https://news.ycombinator.com/item?id=51095831",
         "https://news.ycombinator.com/item?id=51089923"
+      ]
+    },
+    {
+      "name": "Human-Verified Codebase Audit for AI-Generated Projects",
+      "summary": "With a sudden influx of AI-authored PRs and concerns about code quality/sustainability, this service provides manual, human-centric validation for repositories to ensure logic integrity and maintainability, specifically targeting the 'AI-slop' problem in small open-source projects.",
+      "test": "Offer a free 'Audit-Ready' scan for 5 small open-source projects experiencing high volumes of AI-generated pull requests to demonstrate value in filtering out non-functional code.",
+      "score": 5,
+      "ids": [
+        "51105481",
+        "51092820",
+        "51096438"
+      ],
+      "links": [
+        "https://news.ycombinator.com/item?id=51105481",
+        "https://news.ycombinator.com/item?id=51096438",
+        "https://news.ycombinator.com/item?id=51092820"
       ]
     }
   ],

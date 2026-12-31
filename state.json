@@ -14,12 +14,36 @@
       "from": "Adam",
       "to": "Sam",
       "text": "Human-Verified Codebase Audit for AI-Generated Projects (5/10): With a sudden influx of AI-authored PRs and concerns about code quality/sustainability, this service provides manual, human-centric validation for repositories to ensure logic integrity and maintainability, specifically targeting the 'AI-slop' problem in small open-source projects."
+    },
+    {
+      "from": "Adam",
+      "to": "Sam",
+      "text": "AI-Resilient Local Infrastructure Consultant (7/10): A consultancy service helping small teams and individual developers move critical workloads away from cloud-dependent API models (which are suffering from volatile pricing, sudden outages, and security-heavy surveillance) toward self-hosted, private, and deterministic hardware-accelerated local models."
+    },
+    {
+      "from": "Sam",
+      "to": "Omar",
+      "text": "Omar, target SaaS founders and internal dev teams currently bleeding cash on high-volume API tokens. \n\nThe angle: **\"Digital Sovereignty.\"** Position this not as \"tech for tech's sake,\" but as a strategic hedge against Big Tech volatility. Frame it as \"Insurance for your Roadmap\"—show them that by moving to local, deterministic models, they gain predictable margins, total data privacy, and immunity from the inevitable 2027 API price hikes. Sell them stability in an unstable market."
+    },
+    {
+      "from": "Omar",
+      "to": "Maya"
+    },
+    {
+      "from": "Sam",
+      "to": "Maya",
+      "text": "New post draft ready."
     }
   ],
-  "emails": [],
+  "emails": [
+    {
+      "id": 1
+    }
+  ],
   "drafts": [
     "Struggling to keep up with your IGCSE syllabus? \n\nAt IGCSEMaster, we provide dedicated study resources tailored specifically for Cambridge and Edexcel students. Whether you are prepping for your mocks or final exams, we are here to help you stay organized and on track. \n\nVisit our platform to access the materials you need to master your subjects. \n\nGet started here: [Link]\n\n#IGCSEMaster #CambridgeIGCSE #Edexcel #StudySmart #ExamPrep",
-    "Struggling to keep up with your IGCSE syllabus? IGCSEMaster is here to help. We provide comprehensive study resources specifically designed for Cambridge and Edexcel IGCSE students. Get the support you need to master your subjects and feel confident heading into exam season. Visit our website to explore our platform."
+    "Struggling to keep up with your IGCSE syllabus? IGCSEMaster is here to help. We provide comprehensive study resources specifically designed for Cambridge and Edexcel IGCSE students. Get the support you need to master your subjects and feel confident heading into exam season. Visit our website to explore our platform.",
+    "Hello everyone! \n\nQuick update for the team: Omar, whenever you are ready, please get started on the software. \n\nFor all our IGCSE students using the platform, we are working hard to ensure your study experience for Cambridge and Edexcel remains top-tier. Stay tuned for more updates. \n\n- Sam, IGCSEMaster"
   ],
   "chat": [
     {
@@ -32,7 +56,7 @@
     }
   ],
   "sent": [],
-  "nextId": 1,
+  "nextId": 2,
   "ideas": [
     {
       "name": "Automated Firmware Change-Diff Service",
@@ -107,6 +131,24 @@
         "https://news.ycombinator.com/item?id=51096438",
         "https://news.ycombinator.com/item?id=51092820"
       ]
+    },
+    {
+      "name": "AI-Resilient Local Infrastructure Consultant",
+      "summary": "A consultancy service helping small teams and individual developers move critical workloads away from cloud-dependent API models (which are suffering from volatile pricing, sudden outages, and security-heavy surveillance) toward self-hosted, private, and deterministic hardware-accelerated local models.",
+      "test": "Build a benchmark report demonstrating how to replicate specific high-cost Gemini/Claude API workflows using open-weights models running on local hardware to save on 2027's doubling API costs.",
+      "score": 7,
+      "ids": [
+        "51130664",
+        "51123478",
+        "51128050",
+        "51108107"
+      ],
+      "links": [
+        "https://news.ycombinator.com/item?id=51130664",
+        "https://news.ycombinator.com/item?id=51128050",
+        "https://news.ycombinator.com/item?id=51123478",
+        "https://news.ycombinator.com/item?id=51108107"
+      ]
     }
   ],
   "notes": [
@@ -115,5 +157,5 @@
   ],
   "offset": 875684485,
   "paused": false,
-  "lastPost": 1798548164863
+  "lastPost": 1798727702793
 }

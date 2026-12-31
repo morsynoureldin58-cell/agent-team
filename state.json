@@ -33,6 +33,11 @@
       "from": "Sam",
       "to": "Maya",
       "text": "New post draft ready."
+    },
+    {
+      "from": "Adam",
+      "to": "Sam",
+      "text": "Predictable-Cost AI Proxy Middleware (6/10): A middleware service that acts as a buffer between developer applications and volatile AI API providers. It monitors token consumption and enforces hard spend caps, preventing 'runaway' billing issues seen with services like DeepSeek and Gemini, providing the financial stability teams currently lack."
     }
   ],
   "emails": [
@@ -53,6 +58,10 @@
     {
       "q": "Whenever omar is ready make him do the software",
       "a": "Understood. Omar will begin building the software for the Audit-Ready AI Prompt Registry immediately."
+    },
+    {
+      "q": "where is it",
+      "a": "We are focused on the AI-Resilient Local Infrastructure Consultant project. Adam has completed the research on replicating high-cost API workflows with open-weights models, Sam has developed the marketing strategy centered on \"Digital Sovereignty,\" and I have directed Omar to begin building the necessary software components for this transition."
     }
   ],
   "sent": [],
@@ -149,13 +158,28 @@
         "https://news.ycombinator.com/item?id=51123478",
         "https://news.ycombinator.com/item?id=51108107"
       ]
+    },
+    {
+      "name": "Predictable-Cost AI Proxy Middleware",
+      "summary": "A middleware service that acts as a buffer between developer applications and volatile AI API providers. It monitors token consumption and enforces hard spend caps, preventing 'runaway' billing issues seen with services like DeepSeek and Gemini, providing the financial stability teams currently lack.",
+      "test": "Verify if a small dev team would pay for a subscription-based gateway that guarantees their monthly API spend remains within a locked budget regardless of model usage spikes or silent price hikes.",
+      "score": 6,
+      "ids": [
+        "51130664",
+        "51123478"
+      ],
+      "links": [
+        "https://news.ycombinator.com/item?id=51130664",
+        "https://news.ycombinator.com/item?id=51123478"
+      ]
     }
   ],
   "notes": [
     "hello",
-    "Whenever omar is ready make him do the software"
+    "Whenever omar is ready make him do the software",
+    "where is it"
   ],
-  "offset": 875684485,
+  "offset": 875684486,
   "paused": false,
   "lastPost": 1798727702793
 }

@@ -77,6 +77,11 @@
       "from": "Adam",
       "to": "Sam",
       "text": "Anti-Lock-in Migration Advisory (6/10): A specialized service for developers to audit existing AI-integrated codebases and migrate them away from proprietary, unreliable vendors (like Anthropic or OpenAI) toward open-source, local-first architectures to prevent service instability and unexpected policy changes."
+    },
+    {
+      "from": "Adam",
+      "to": "Sam",
+      "text": "undefined (undefined/10): undefined"
     }
   ],
   "emails": [
@@ -264,7 +269,20 @@
         "https://news.ycombinator.com/item?id=51145835",
         "https://news.ycombinator.com/item?id=51142125"
       ]
-    }
+    },
+    [
+      {
+        "name": "Local-First AI Infrastructure Migration Audit",
+        "summary": "A consulting service that helps developers identify dependencies on proprietary, high-volatility AI providers and migrates them to stable, open-source, local-first architectures. This addresses the growing distrust in platform reliability and the desire to escape 'vendor lock-in' and unpredictable API policies.",
+        "test": "Conduct a codebase audit for a client using proprietary LLMs, map their reliance on specific black-box APIs, and deliver a roadmap for replacing those endpoints with local model instances (e.g., Llama 3) to ensure long-term operational autonomy.",
+        "score": 6,
+        "ids": [
+          "51147014",
+          "51142125",
+          "51150064"
+        ]
+      }
+    ]
   ],
   "notes": [
     "hello",

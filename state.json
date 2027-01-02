@@ -72,6 +72,11 @@
       "from": "Sam",
       "to": "Maya",
       "text": "New post draft ready."
+    },
+    {
+      "from": "Adam",
+      "to": "Sam",
+      "text": "Anti-Lock-in Migration Advisory (6/10): A specialized service for developers to audit existing AI-integrated codebases and migrate them away from proprietary, unreliable vendors (like Anthropic or OpenAI) toward open-source, local-first architectures to prevent service instability and unexpected policy changes."
     }
   ],
   "emails": [
@@ -242,6 +247,22 @@
       "links": [
         "https://news.ycombinator.com/item?id=51150413",
         "https://news.ycombinator.com/item?id=51147014"
+      ]
+    },
+    {
+      "name": "Anti-Lock-in Migration Advisory",
+      "summary": "A specialized service for developers to audit existing AI-integrated codebases and migrate them away from proprietary, unreliable vendors (like Anthropic or OpenAI) toward open-source, local-first architectures to prevent service instability and unexpected policy changes.",
+      "test": "Offer an initial 'Dependency Health Check' where you identify specific closed-source API calls in a client's repository and propose a roadmap for refactoring those modules to use local, self-hosted LLMs using open-source orchestration tools.",
+      "score": 6,
+      "ids": [
+        "51147014",
+        "51142125",
+        "51145835"
+      ],
+      "links": [
+        "https://news.ycombinator.com/item?id=51147014",
+        "https://news.ycombinator.com/item?id=51145835",
+        "https://news.ycombinator.com/item?id=51142125"
       ]
     }
   ],
